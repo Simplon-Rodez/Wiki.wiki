@@ -29,6 +29,7 @@
 
 * Introduction JS - Fonction, variable, condition
 * Calculatrice
+* [Js-exercice](https://github.com/Simplon-Rodez/JS-exercices)
 
 ## Vendredi
 
