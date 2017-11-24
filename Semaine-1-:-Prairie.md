@@ -15,3 +15,22 @@
  * Ubuntu : 
    * [Installation Ubuntu](https://doc.ubuntu-fr.org/installation)
  * Sublime text 
+
+## Mardi
+
+* Découverte de Git
+* Projet CV - HTML & CSS
+
+## Mercredi
+
+* [Défis d'intégration](https://github.com/Simplon-Rodez/D-fis-integrations) - Pair-programming
+
+## Jeudi 
+
+* Introduction JS - Fonction, variable, condition
+* Calculatrice
+
+## Vendredi
+
+* Découverte des méthodes agiles - SCRUM :  Focus des backlogs
+* [Défis restaurant](https://github.com/Simplon-Rodez/defis-restaurant)
