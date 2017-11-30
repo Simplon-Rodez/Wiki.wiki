@@ -1,4 +1,4 @@
-# Semaine 01 - du 20/11/2017 au 24/11/2017
+# Semaine 02 - du 20/11/2017 au 24/11/2017
 
 ## Objectif : 
 
