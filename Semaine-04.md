@@ -23,4 +23,4 @@ Atelier - Technique de recherche d'emploie
 
 ## Mercredi :
 
- 
+- [Exercice Algo](https://github.com/Simplon-Rodez/Algo)
